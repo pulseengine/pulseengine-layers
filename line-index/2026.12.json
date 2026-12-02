@@ -1,0 +1,13 @@
+{
+  "line": "2026.12",
+  "counter": 1,
+  "issued-at": "2026-12-02T20:47:59Z",
+  "layers": [
+    {
+      "layer": "2026.12.0",
+      "digest": "sha256:9045dd30226efc2f71039891432b33c90cb91daa6a17697729c97a4abc1afd9e",
+      "channel": "rolling",
+      "counter": 1
+    }
+  ]
+}
