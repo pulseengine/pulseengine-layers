@@ -274,7 +274,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 [[tool]]
 name    = "varve-producer"
 repo    = "pulseengine/varve"
-version = "v0.48.0"
+version = "v0.48.1"
 
 # The VIEWER for the documentation this layer already carries.
 #
@@ -302,7 +302,7 @@ version = "v0.48.0"
 [[tool]]
 name    = "varve-serve"
 repo    = "pulseengine/varve"
-version = "v0.48.0"
+version = "v0.48.1"
 
 # jess is a HUB: its v0.7.2 RELEASE ships `with-device` at payload version
 # 0.2.2, so the release tag and the payload's own version are different
@@ -364,7 +364,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 # platform's payload as unbuilt and deposits the three that exist.
 [[tool]]
 name    = "warte"
-version = "v1.6.63"
+version = "v1.6.69"
 layout  = "raw-per-platform"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
@@ -410,8 +410,8 @@ asset   = "spar-aadl-%P-%V.vsix"
 [[crate]]
 name    = "varve-core"
 repo    = "pulseengine/varve"
-version = "0.48.0"
-release = "v0.48.0"
+version = "0.48.1"
+release = "v0.48.1"
 
 # ── documentation (kind = "docs") ───────────────────────────────────────────
 # The API documentation for the crate above, and `documents` is what ties the
@@ -428,8 +428,8 @@ release = "v0.48.0"
 [[docs]]
 name      = "varve-core-api"
 repo      = "pulseengine/varve"
-version   = "0.48.0"
-release   = "v0.48.0"
+version   = "0.48.1"
+release   = "v0.48.1"
 format    = "rustdoc"
 entry     = "varve_core/index.html"
 title     = "varve-core API"
