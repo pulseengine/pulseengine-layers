@@ -372,6 +372,18 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 "aarch64-unknown-linux-gnu" = "warte-%V-linux-arm64"
 "x86_64-unknown-linux-gnu"  = "warte-%V-linux-amd64"
 
+# zwinger: smithy pins it the way it pins with-device. Linux ships only
+# static musl archives and there is no x86_64-apple-darwin build, so the
+# platform list names the three that exist and Linux maps to the musl asset
+# under the gnu KEY (a platform key, not a libc claim; see synth above).
+[[tool]]
+name    = "zwinger"
+version = "v0.1.4"
+platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
+[tool.asset-for]
+"x86_64-unknown-linux-gnu"  = "zwinger-%R-x86_64-unknown-linux-musl.tar.gz"
+"aarch64-unknown-linux-gnu" = "zwinger-%R-aarch64-unknown-linux-musl.tar.gz"
+
 # ── VS Code extensions (kind = "vsix") ──────────────────────────────────────
 # `%V` is the bare version; `%P` the VS Code platform tag where the extension
 # is per-platform. An entry with no %P is one portable package.
