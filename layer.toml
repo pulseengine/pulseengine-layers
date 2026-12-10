@@ -101,7 +101,16 @@
 # earlier in the same run, and the producer reads back what it writes.
 # Measured 2026-11-08: the v0.46.0 `plan` accepts this file with only the
 # version line changed.
-version = "v0.46.0"
+# v0.48.3, not v0.46.0: the scan answers with an upstream's highest stable
+# release in the newest tag's family, not GitHub's "latest" (varve#428,
+# varve#432), and reports a prerelease-only upstream instead of failing.
+# v0.47.0 binds every proof to its release: a version and a release tag
+# must name the same release, and an asset name must carry %V or %R, so
+# with-device and wsc now state why they are carried (see their entries).
+# Every pinned release's SHA256SUMS is cosign-signed from its own tag, which
+# the v0.48.3 deposit requires. Measured 2026-12-10: the v0.48.3 `plan`
+# accepts this file.
+version = "v0.48.3"
 
 [realm]
 name    = "pulseengine"
@@ -332,6 +341,7 @@ repo    = "pulseengine/jess"
 version = "0.5.0"
 release = "v0.7.3"
 asset   = "with-device-%V-%T.tar.gz"
+unbound-release-reason = "jess tags its releases with its own version; with-device ships inside them under its own version, and every asset name carries that version (%V)"
 
 # wsc ships as raw per-platform binaries from sigil, not a tarball.
 [[tool]]
@@ -348,6 +358,7 @@ layout  = "raw-per-platform"
 # sigil publishes no x86_64-apple-darwin build since v0.12.2 (the org dropped
 # Intel macOS), so the platform list names the three that exist.
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
+unbound-release-reason = "sigil names its wsc binaries with no version; its SHA256SUMS.txt is cosign-signed from the release tag, which binds them to the release"
 [tool.asset-for]
 "aarch64-apple-darwin"      = "wsc-macos-aarch64"
 "aarch64-unknown-linux-gnu" = "wsc-linux-aarch64"
