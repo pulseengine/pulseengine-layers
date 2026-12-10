@@ -378,7 +378,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 # under the gnu KEY (a platform key, not a libc claim; see synth above).
 [[tool]]
 name    = "zwinger"
-version = "v0.1.4"
+version = "v0.1.5"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
 "x86_64-unknown-linux-gnu"  = "zwinger-%R-x86_64-unknown-linux-musl.tar.gz"
