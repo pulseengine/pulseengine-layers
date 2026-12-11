@@ -395,6 +395,18 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 "x86_64-unknown-linux-gnu"  = "zwinger-%R-x86_64-unknown-linux-musl.tar.gz"
 "aarch64-unknown-linux-gnu" = "zwinger-%R-aarch64-unknown-linux-musl.tar.gz"
 
+# kapsel: the native CLI (the WASM capability shell for agents) from v0.4.1 on,
+# the first release with prebuilt binaries. Linux ships only static musl
+# archives and there is no x86_64-apple-darwin build; Linux maps to the musl
+# asset under the gnu KEY, as for synth and zwinger above.
+[[tool]]
+name    = "kapsel"
+version = "v0.4.1"
+platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
+[tool.asset-for]
+"x86_64-unknown-linux-gnu"  = "kapsel-%R-x86_64-unknown-linux-musl.tar.gz"
+"aarch64-unknown-linux-gnu" = "kapsel-%R-aarch64-unknown-linux-musl.tar.gz"
+
 # ── VS Code extensions (kind = "vsix") ──────────────────────────────────────
 # `%V` is the bare version; `%P` the VS Code platform tag where the extension
 # is per-platform. An entry with no %P is one portable package.
