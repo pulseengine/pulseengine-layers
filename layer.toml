@@ -194,7 +194,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 "aarch64-unknown-linux-gnu" = "ordeal-%R-aarch64-unknown-linux-musl.tar.gz"
 [[tool]]
 name    = "loom"
-version = "v1.6.0"
+version = "v1.7.0"
 
 [[tool]]
 name    = "meld"
@@ -221,7 +221,7 @@ version = "v0.77.0"
 # as meld above (varve#175).
 [[tool]]
 name    = "plant"
-version = "v0.5.1"
+version = "v0.7.0"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
 "x86_64-unknown-linux-gnu"  = "plant-%R-x86_64-unknown-linux-musl.tar.gz"
@@ -375,7 +375,7 @@ unbound-release-reason = "sigil names its wsc binaries with no version; its SHA2
 # platform's payload as unbuilt and deposits the three that exist.
 [[tool]]
 name    = "warte"
-version = "v1.6.80"
+version = "v1.6.81"
 layout  = "raw-per-platform"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
@@ -389,7 +389,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 # under the gnu KEY (a platform key, not a libc claim; see synth above).
 [[tool]]
 name    = "zwinger"
-version = "v0.1.6"
+version = "v0.1.7"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
 "x86_64-unknown-linux-gnu"  = "zwinger-%R-x86_64-unknown-linux-musl.tar.gz"
