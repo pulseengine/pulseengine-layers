@@ -375,7 +375,7 @@ unbound-release-reason = "sigil names its wsc binaries with no version; its SHA2
 # platform's payload as unbuilt and deposits the three that exist.
 [[tool]]
 name    = "warte"
-version = "v1.6.82"
+version = "v1.6.83"
 layout  = "raw-per-platform"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
