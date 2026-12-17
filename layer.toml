@@ -148,7 +148,7 @@ version = "v0.50.0"
 # names the three that exist.
 [[tool]]
 name    = "synth"
-version = "v0.91.0"
+version = "v0.92.0"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 # Ingested from the STATIC MUSL asset. The key is still the gnu triple because
