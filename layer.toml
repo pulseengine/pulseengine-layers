@@ -137,7 +137,7 @@ registry = "oci://ghcr.io/pulseengine/layers"
 # three that exist; Linux keeps the default gnu archives.
 [[tool]]
 name    = "rivet"
-version = "v0.44.0"
+version = "v0.44.1"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 [[tool]]
@@ -177,7 +177,7 @@ name    = "ordeal"
 # every consumer a prover that can certify a false result.
 # No x86_64-apple-darwin build from v0.38.0 on, so the platform list names
 # the three that exist.
-version = "v0.39.0"
+version = "v0.39.1"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 # loom v1.4.1 publishes no aarch64-unknown-linux-gnu build. The assembler
@@ -283,7 +283,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 [[tool]]
 name    = "varve-producer"
 repo    = "pulseengine/varve"
-version = "v0.48.4"
+version = "v0.48.5"
 
 # The VIEWER for the documentation this layer already carries.
 #
@@ -311,7 +311,7 @@ version = "v0.48.4"
 [[tool]]
 name    = "varve-serve"
 repo    = "pulseengine/varve"
-version = "v0.48.4"
+version = "v0.48.5"
 
 # jess is a HUB: its v0.7.2 RELEASE ships `with-device` at payload version
 # 0.2.2, so the release tag and the payload's own version are different
@@ -375,7 +375,7 @@ unbound-release-reason = "sigil names its wsc binaries with no version; its SHA2
 # platform's payload as unbuilt and deposits the three that exist.
 [[tool]]
 name    = "warte"
-version = "v1.6.85"
+version = "v1.6.87"
 layout  = "raw-per-platform"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
@@ -402,7 +402,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 [[vsix]]
 name    = "rivet-sdlc"
 repo    = "pulseengine/rivet"
-version = "v0.44.0"
+version = "v0.44.1"
 asset   = "rivet-sdlc-%V.vsix"
 
 [[vsix]]
@@ -433,8 +433,8 @@ asset   = "spar-aadl-%P-%V.vsix"
 [[crate]]
 name    = "varve-core"
 repo    = "pulseengine/varve"
-version = "0.48.4"
-release = "v0.48.4"
+version = "0.48.5"
+release = "v0.48.5"
 
 # ── documentation (kind = "docs") ───────────────────────────────────────────
 # The API documentation for the crate above, and `documents` is what ties the
@@ -451,8 +451,8 @@ release = "v0.48.4"
 [[docs]]
 name      = "varve-core-api"
 repo      = "pulseengine/varve"
-version   = "0.48.4"
-release   = "v0.48.4"
+version   = "0.48.5"
+release   = "v0.48.5"
 format    = "rustdoc"
 entry     = "varve_core/index.html"
 title     = "varve-core API"
