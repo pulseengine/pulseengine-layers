@@ -148,7 +148,7 @@ version = "v0.50.0"
 # names the three that exist.
 [[tool]]
 name    = "synth"
-version = "v0.92.0"
+version = "v0.92.1"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 # Ingested from the STATIC MUSL asset. The key is still the gnu triple because
@@ -389,7 +389,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 # under the gnu KEY (a platform key, not a libc claim; see synth above).
 [[tool]]
 name    = "zwinger"
-version = "v0.1.8"
+version = "v0.1.9"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
 "x86_64-unknown-linux-gnu"  = "zwinger-%R-x86_64-unknown-linux-musl.tar.gz"
