@@ -1,0 +1,21 @@
+{
+  "line": "2026.12",
+  "counter": 25,
+  "issued-at": "2027-01-04T08:00:00Z",
+  "support-until": "2027-01-24",
+  "known-problems": [
+    {
+      "id": "PULSEENGINE-LAYERS-2026.12-WITNESS-WASMTIME",
+      "title": "witness up to 0.46.2 has a wasmtime with critical security faults built in",
+      "severity": "critical",
+      "affected": [
+        "2026.12.0",
+        "2026.12.1",
+        "2026.12.2",
+        "2026.12.3"
+      ],
+      "workaround": "Don't run programs you don't trust with it. Update to 0.46.4 or newer (in layer pulseengine 2026.12.6). Its MC/DC results still have the known fault described on the release page: https://github.com/pulseengine/witness/releases/tag/v0.46.4",
+      "detection": "witness 0.46.2 (wasmtime 50.0.3): https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-wpp4-fx5c-2pjv https://github.com/bytecodealliance/wasmtime/security/advisories/GHSA-grwg-pjfq-cww7"
+    }
+  ]
+}
