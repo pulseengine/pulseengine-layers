@@ -177,7 +177,7 @@ name    = "ordeal"
 # every consumer a prover that can certify a false result.
 # No x86_64-apple-darwin build from v0.38.0 on, so the platform list names
 # the three that exist.
-version = "v0.39.1"
+version = "v0.39.3"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 # loom v1.4.1 publishes no aarch64-unknown-linux-gnu build. The assembler
@@ -375,7 +375,7 @@ unbound-release-reason = "sigil names its wsc binaries with no version; its SHA2
 # platform's payload as unbuilt and deposits the three that exist.
 [[tool]]
 name    = "warte"
-version = "v1.6.87"
+version = "v1.6.88"
 layout  = "raw-per-platform"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 [tool.asset-for]
