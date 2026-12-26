@@ -148,7 +148,7 @@ version = "v0.51.0"
 # names the three that exist.
 [[tool]]
 name    = "synth"
-version = "v0.92.1"
+version = "v0.92.2"
 platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknown-linux-gnu"]
 
 # Ingested from the STATIC MUSL asset. The key is still the gnu triple because
@@ -194,7 +194,7 @@ platforms = ["aarch64-apple-darwin", "aarch64-unknown-linux-gnu", "x86_64-unknow
 "aarch64-unknown-linux-gnu" = "ordeal-%R-aarch64-unknown-linux-musl.tar.gz"
 [[tool]]
 name    = "loom"
-version = "v1.8.0"
+version = "v1.8.1"
 
 [[tool]]
 name    = "meld"
