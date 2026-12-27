@@ -46,7 +46,8 @@
         "2026.12.21",
         "2026.12.22",
         "2026.12.23",
-        "2026.12.24"
+        "2026.12.24",
+        "2026.12.25"
       ],
       "workaround": "Use sieve 0.6.0 (https://github.com/pulseengine/sieve/releases/tag/v0.6.0), which says run for every job, and check your job conditions as the notice describes. If you can't update yet, make sieve say run for every job: in sieve.toml, section [run_all], set prefixes = [\"\"]. This helps only against the first of the three causes in the notice (a wrong skip without an attacker). It does not protect against a pull request made to cause a skip, or against a crafted file name. `sieve check-graph` can fail with this setting.",
       "detection": "https://github.com/pulseengine/sieve/security/advisories/GHSA-jr2g-c8hq-mcrx"
